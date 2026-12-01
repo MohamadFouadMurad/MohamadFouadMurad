@@ -1,61 +1,47 @@
 <div align="center">
-
-## 👋 Hi there, I'm Mohamad Fouad Murad
-
-I am a **Software Engineering Student** at Prince Sattam Bin Abdulaziz University 🎓. I am deeply passionate about **Back-End Development**, low-level logic structures, system architecture, and Artificial Intelligence 🚀. 
-
-I focus on writing highly optimized code, mastering algorithms, and handling structural dynamic states inside scalable systems.
-
----
-
-### 💻 More About Me
-
-* 🛠️ **Current Focus:** Deepening my expertise in Back-End Engineering, algorithmic problem solving, and effective memory management routines.
-
-* 🧠 **Technical Path:** Building strong software engineering foundations using structured programming and multi-agent AI systems.
-
-* 🎓 **Academic Lifecycle:** Actively participating in software innovation bootcamps, technical hackathons, and global technology conferences.
-
-* 🚀 **Open Source:** I constantly deploy system blueprints and console applications directly to GitHub.
-
-* 💼 **Connect with me:** Check out my professional milestones on LinkedIn or read through my repository codebases below.
-
----
-
-### 🛠️ Tech Stack & Core Tools
-
-#### 💡 Languages & Frameworks
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-#### ⚙️ Tools & Environments
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
-
----
-
-### 🚀 Highlighted Engineering Projects
-Soon........
-
----
-
-### ✍️ Random Dev Quote  
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-
-### 🌐 Connect With Me
-
-<a href="https://www.linkedin.com/in/mohamad-fouad-murad" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
-</a>
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=foadmurad022@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-
-<br /><br />
-
----
-
-### 📊 Profile Stats
-![Profile Views](https://views.whatilearened.today/views/github/MohamadFouadMurad/MohamadFouadMurad.svg)
-
+  <h1>👋 Hi there, I'm Mohamad Fouad Murad</h1>
+  <p>
+    <strong>Software Engineering Student at Prince Sattam Bin Abdulaziz University (PSAU)</strong><br>
+    Focused on Back-End Development, Data Structures, Object-Oriented Programming, and System Design.
+  </p>
 </div>
+
+---
+
+### 👨‍💻 About Me
+- 🎓 Pursuing a B.Sc. in **Software Engineering** with a focus on **Back-End Development**.
+- 💻 Building strong problem-solving and memory management foundations in **C++** (custom data structures, OOP architectures, and algorithmic problem solving).
+- 🚀 Currently expanding into **C# & .NET Framework** for desktop and back-end application development.
+- 🏆 Active participant in university tech hackathons and AI/software engineering bootcamps.
+
+---
+
+<div align="center">
+  <h3>🛠️ Tech Stack & Core Tools</h3>
+
+  <p><strong>💡 Languages & Frameworks</strong></p>
+  <p>
+    <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+    <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
+  </p>
+
+  <p><strong>⚙️ Tools & Environments</strong></p>
+  <p>
+    <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/VISUAL%20STUDIO%20CODE-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+    <img src="https://img.shields.io/badge/VISUAL%20STUDIO-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white" alt="Visual Studio" />
+  </p>
+</div>
+
+---
+
+### 📌 Featured Implementations
+- **[Custom Generic Data Structures & Algorithms (C++)](https://github.com/MohamadFouadMurad/ProgrammingAdvices-course-13):** Pointer-based Doubly Linked Lists, Dynamic Arrays, Stacks, Queues, Undo/Redo engine, and a Ticket Queue Management System built from scratch using templates.
+- **[OOP Bank & Currency Exchange System (C++)](https://github.com/MohamadFouadMurad/ProgrammingAdvices-course-11):** Modular console banking application featuring role-based permissions, user management, transaction logs, and currency conversion.
+- **[OOP Core Concepts & Custom Libraries (C++)](https://github.com/MohamadFouadMurad/ProgrammingAdvices-course-10):** Reusable C++ header libraries (`clsString`, `clsDate`, `clsPeriod`, `clsInputValidate`) demonstrating inheritance and polymorphism.
+
+---
+
+<div align="center">
+  <h3>🌐 Connect With Me
